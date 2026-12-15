@@ -18,6 +18,7 @@ A skill loads another by name — `~/.claude/skills/<name>/SKILL.md` — so movi
 | `/port-adapter-architecture` | Claude | root | layers, ports & adapters, where code belongs |
 | `/clean-function` | Claude | root | backend function bodies as named steps (not frontend) |
 | `/grilling` | Claude | root | the interview |
+| `/fix-bug` | Claude | root | bug fix: root cause, failing test first, readable fix, ask before impact |
 | `/to-prd` | you | root | conversation → PRD published to the issue tracker |
 | `/timesheet` | you | local only, git-ignored | Taskfolio timesheet review / update / push |
 | `/retro` | you | root | session retrospective → fixes to skills, CLAUDE.md, memory |
@@ -62,7 +63,7 @@ Root = uses no other skill. Composed = binds others; see its **Uses**.
 /to-prd                              conversation → PRD in the issue tracker
 └── /setup-matt-pocock-skills        tracker + labels setup, only if missing (external)
 
-roots (use nothing): /commit-checkpoint · /port-adapter-architecture · /clean-function · /grilling · /timesheet · /retro · /graphify
+roots (use nothing): /commit-checkpoint · /port-adapter-architecture · /clean-function · /grilling · /fix-bug · /timesheet · /retro · /graphify
 ```
 
 Flow walkthrough: [plan-build-flow.md](plan-build-flow.md).
